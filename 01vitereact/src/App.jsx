@@ -1,8 +1,8 @@
+import Gautam from './gautam';
+
 function App() {
   return (
-<h1>
-new project
-</h1>
+<Gautam/>
   )
 }
 
